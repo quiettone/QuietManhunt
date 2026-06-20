@@ -1,0 +1,14 @@
+# QuietManhunt Configuration
+
+# Ban phase duration in seconds
+ban-phase-duration: 45
+
+# Possible headstart times (seconds) for /quiet_random
+# Set to [0] to always have no headstart
+random-times: [0, 5, 10, 20, 30]
+
+# How far (blocks) from the village center runners spawn
+village-spawn-distance: 50
+
+# Biome search radius (blocks) when looking for a plains village
+biome-search-radius: 15000

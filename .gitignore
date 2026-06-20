@@ -1,0 +1,16 @@
+# Gradle build output
+build/
+.gradle/
+
+# IntelliJ IDEA (workspace-specific files already in .idea/.gitignore)
+.idea/workspace.xml
+.idea/shelf/
+
+# Compiled output
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db

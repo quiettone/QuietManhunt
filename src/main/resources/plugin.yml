@@ -1,0 +1,32 @@
+name: QuietManhunt
+version: '${version}'
+main: com.quiettone.manhunt.QuietManhunt
+api-version: 1.20
+description: Production-ready Manhunt plugin by QuietTone
+authors:
+  - quiettone
+website: https://github.com/quiettone
+commands:
+  quiet_manhunt:
+    description: Opens the Manhunt GUI
+    permission: quiet.manhunt
+    usage: /quiet_manhunt
+  quietprepare:
+    description: Finds a plains village and teleports players
+    permission: quiet.manhunt
+    usage: /quietprepare
+  quiet_random:
+    description: Selects a random runner and sets the timer
+    permission: quiet.manhunt
+    usage: /quiet_random
+  ban:
+    description: Bans a category during the ban phase
+    permission: quiet.ban
+    usage: /ban [number]
+permissions:
+  quiet.manhunt:
+    description: Allows managing the manhunt game
+    default: op
+  quiet.ban:
+    description: Allows banning categories during ban phase
+    default: true
