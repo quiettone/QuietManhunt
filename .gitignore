@@ -2,9 +2,8 @@
 build/
 .gradle/
 
-# IntelliJ IDEA (workspace-specific files already in .idea/.gitignore)
-.idea/workspace.xml
-.idea/shelf/
+# IntelliJ IDEA
+.idea/
 
 # Compiled output
 *.class
