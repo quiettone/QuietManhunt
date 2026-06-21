@@ -292,7 +292,7 @@ public class ManhuntManager {
         if (countdownTask != null) countdownTask.cancel();
         if (compassTask != null) compassTask.cancel();
 
-        Bukkit.broadcastMessage(s("quietmanhunt.game.over_broadcast", of("reason", reason)));
+        Bukkit.broadcastMessage("§8[§5QuietTone§8] " + s("quietmanhunt.game.over_broadcast", of("reason", reason)));
 
         for (Player p : Bukkit.getOnlinePlayers()) {
             p.sendTitle(text(p, "quietmanhunt.game.over_title", no()), reason, 5, 60, 15);
